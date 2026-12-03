@@ -123,4 +123,4 @@ Network images were drawn in Gephi (default layout, isolated nodes hidden), so n
 
 ## Acknowledgments
 
-AI assistance (Claude, Anthropic) was used to check the A1-A3 list-building steps, draft the poster layout and figures, and review wording. A1-A3 pipelines were run by Gabriel J and all reported numbers come from the author's own notebook and output files.
+AI assistance (Claude, Anthropic) was used to check the A1-A3 list-building steps, draft the poster layout and figures, and review wording. A1-A3 pipelines were run by Gabriel J and all reported numbers come from my own notebook and output files.
