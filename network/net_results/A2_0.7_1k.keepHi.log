@@ -1,0 +1,9 @@
+
+Command line arguments: 
+	./tools/keepHi_source/keepHi ./network/A2_disc_network_0.7.gml 5124 199670 1000 A2_0.7_1k.gml 
+
+Edges with weight of 0.802333 or higher will be kept.
+1000 edges written to 'A2_0.7_1k.gml' (0 retained due to ties).
+
+0.368366 seconds.
+

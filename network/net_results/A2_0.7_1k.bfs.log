@@ -1,0 +1,32 @@
+
+Command line arguments: 
+	./tools/bfs_v.1.2_source/bfs A2_0.7_1k.gml A2_0.7_1k.bfs 
+
+
+Node numbers range from 1 to 5124
+Reading in graph from 'A2_0.7_1k.gml'...
+
+
+Finding components...
+
+
+5040 vertices with degree zero
+2 components with only 2 vertices
+1 components with 3 or more vertices
+
+Sizes of non-singleton components:
+	max = 80, min = 2, median = 2.0, average = 28.000000
+	95 percent confidence interval: 80.000000, -24.000000
+
+Densities of non-singleton components:
+	max = 1.000000, min = 0.315823, median = 1.000000, average = 0.771941
+	95 percent confidence interval: 1.228059, 0.315823
+
+	5040 components with 1 vertices
+	2 components with 2 vertices
+	1 components with 80 vertices
+80 vertices in largest component overall
+1 components are not cliques
+1000 edges explored
+0 duplicate edges not counted in edge count
+0.008122 seconds

@@ -1,0 +1,21 @@
+
+Command line arguments: 
+	/home/gajn9r/Desktop/Restart/P5/tools/duo_v.2.1/duo /home/gajn9r/Desktop/Restart/P5/network/A1_disc_network /home/gajn9r/Desktop/Restart/P5/network/A1_disc_network_0.7.gml 384 2562 1 7 0.7 
+
+
+**Important: Assumed rows represent analytes in input file.**
+
+Assumed 7 header rows and 1 header columns in '/home/gajn9r/Desktop/Restart/P5/network/A1_disc_network'.
+384 individuals and 2562 analytes.
+Duo minimum threshold of 0.70 used.
+Detected 0 missing values.
+Expression value considered high if >= 0.591647 and low if <= 0.432541.
+Expression values range from 0.000000 to 1.000000.
+0 missing values in input file.
+295143 high expression values in data.
+295146 low expression values in data.
+
+Printed 347803 edges, which are significant (p-val = 0.050) following 100 permutation trials.
+Duo values range from 0.700004 to 0.852954.
+10.780280 seconds.
+

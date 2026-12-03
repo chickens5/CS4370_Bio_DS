@@ -1,0 +1,6 @@
+Pattern 1 with 2 analytes	Associated if <0.537	78(51.3%) Cases	52(34.2%) Controls
+	odds ratio: 2.027(1.277,3.217)	Youden J: 0.171	YJ pval: 0.01270
+
+	2409	"MIMAT0027670"	LOW
+	2541	"MIMAT0031095"	LOW
+

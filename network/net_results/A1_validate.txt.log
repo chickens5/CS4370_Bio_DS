@@ -1,0 +1,31 @@
+
+Command line arguments: 
+	./tools/validate_v1.1/validate ./validation/A1_val_cases ./validation/A1_val_controls 96 96 2562 7 1 A1_d2d.txt.sig A1_validate.txt A1_0.7_1k.bfs 
+
+Checking for associations for diseased cases in './validation/A1_val_cases' when compared to normal controls in './validation/A1_val_controls'.
+Patterns given in 'A1_0.7_1k.bfs' will be tested for associations.
+Youden J p-value less than 0.050000 used for testing significance.
+
+96 Cases and 96 Controls with data for 2562 analytes.
+10000 permutations will be performed for each p-value computation.
+Assumed 7 header rows and 1 header columns in './validation/A1_val_cases' and './validation/A1_val_controls'.
+
+
+***Important: Assumed each column of these files corresponds to an individual and each row corresponds to an analyte.***
+
+Assumed that node numbers >= 2562 represent high expression association, while node numbers below represent low expression association in the patterns (.bfs) file.
+
+
+IMPORTANT: ALREADY_NORMALIZED is set to TRUE so it is assumed each analyte in the dataset has been normalized and values range from zero to one.***
+
+Minimum percentage of Cases/Controls allowed as a subtype are 5 / 5, respectively, (5.000000%).
+
+3 patterns in cluster (.bfs) file.
+5042 singletons in patterns file.
+Largest pattern has 78 analyte states.
+
+0 missing data values in input files.
+
+
+0.142978 seconds.
+
