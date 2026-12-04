@@ -1,0 +1,32 @@
+
+Command line arguments: 
+	./tools/d2d_v2.0_src/d2d discovery/AD_disc discovery/DLB_disc 113 113 2562 7 1 A3_d2d.txt network/A3_net_1k.bfs 
+
+Checking for associations for diseased cases in 'discovery/AD_disc' when compared to normal controls in 'discovery/DLB_disc'.
+Patterns given in 'network/A3_net_1k.bfs' will be tested for associations.
+Youden J p-values used for testing significance.
+
+113 Cases and 113 Controls.
+2562 analytes/patterns.
+10000 permutations will be performed for each analyte.
+Assumed 7 header rows and 1 header columns in 'discovery/AD_disc' and 'discovery/DLB_disc'.
+
+
+***Important: Assumed each column of these files corresponds to an individual and each row corresponds to an analyte.***
+
+Assuming data has been normalized previously (change NORMALIZE in d2d.h if this is not true).
+
+Assumed that values >= 2562 represent high expression association, while numbers below represent low expression association in the patterns file.
+
+
+Minimum percentage of Cases/Controls allowed as a subtype are 6 / 6, respectively, (0.050000%).
+
+9 patterns to be tested.
+4948 singletons in patterns file.
+Largest pattern has 94 analyte states.
+
+0 missing data values in input files.
+
+
+2.428765 seconds.
+

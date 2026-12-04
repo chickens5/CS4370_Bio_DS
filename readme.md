@@ -117,7 +117,7 @@ Network images were drawn in Gephi (default layout, isolated nodes hidden), so n
 
 ## Software
 
-- Course-provided C++ tools from the Climer Lab: `normalize` v1.1, `transpose`, `extractRows`, `dataRetainer` v1.0, `duo` v2.1, `keepHi`, `bfs` v1.2, `d2d` v2.0 and `validate` v1.1. These are not included here; obtain them from the course.
+- Course-provided C++ tools from the Climer Lab: `normalize` v1.1, `transpose`, `extractRows`, `dataRetainer` v1.0, `duo` v2.1, `keepHi`, `bfs` v1.2, `d2d` v2.0 and `validate` v1.1.
 - Ran on the UMSL Hellbender cluster with SLURM (`sbatch`), plus Excel for list building.
 - Gephi (Bastian M, Heymann S, Jacomy M. Gephi: an open source software for exploring and manipulating networks. ICWSM 2009) for network images.
 

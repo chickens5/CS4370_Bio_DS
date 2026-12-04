@@ -1,0 +1,34 @@
+
+Command line arguments: 
+	./tools/bfs_v.1.2_source/bfs network/A3_net_1k.gml network/A3_net_1k.bfs 
+
+
+Node numbers range from 1 to 5124
+Reading in graph from 'network/A3_net_1k.gml'...
+
+
+Finding components...
+
+
+4948 vertices with degree zero
+5 components with only 2 vertices
+4 components with 3 or more vertices
+
+Sizes of non-singleton components:
+	max = 94, min = 2, median = 2.0, average = 19.555555
+	95 percent confidence interval: 42.295902, -3.184792
+
+Densities of non-singleton components:
+	max = 1.000000, min = 0.107351, median = 1.000000, average = 0.679047
+	95 percent confidence interval: 0.939733, 0.418361
+
+	4948 components with 1 vertices
+	5 components with 2 vertices
+	2 components with 5 vertices
+	1 components with 62 vertices
+	1 components with 94 vertices
+94 vertices in largest component overall
+4 components are not cliques
+1108 edges explored
+0 duplicate edges not counted in edge count
+0.015687 seconds

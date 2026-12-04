@@ -1,0 +1,28 @@
+Timer started.
+
+Command line arguments: 
+	/home/gajn9r/Desktop/Restart/P6/tools/duo_v.2.1/duo /home/gajn9r/Desktop/Restart/P6/network/A3_net /home/gajn9r/Desktop/Restart/P6/network/A3_net_0.7.gml 226 2562 1 7 0.7 
+
+Summary output will be recorded in '/home/gajn9r/Desktop/Restart/P6/network/A3_net_0.7.duo.log'.
+
+
+**Important: Assumed rows represent analytes in input file.**
+
+Assumed 7 header rows and 1 header columns in '/home/gajn9r/Desktop/Restart/P6/network/A3_net'.
+226 individuals and 2562 analytes.
+Duo minimum threshold of 0.7 used.
+The highest and lowest 30% of values globally will be considered high/low expression.
+Detected 0 missing values.
+Expression value considered high if >= 0.579367, and low if <= 0.423095.
+Expression values range from 0 to 1.
+0 missing values in input file.
+173706 high expression values in data.
+173704 low expression values in data.
+
+Printed 179107 edges, which are significant (p-val = 0.05) following 100 permutation trials.
+Duo values range from 0.700024 to 0.847819.
+
+Timer stopped.
+4.87 seconds.
+
+srun: error: c133: task 0: Exited with exit code 163
