@@ -109,7 +109,7 @@ Network images were drawn in Gephi (default layout, isolated nodes hidden), so n
 ## Limitations
 
 - One cohort (GSE120584); Discovery and Validation were split from the same data, with no external validation.
-- A1 and A2 cases are older and more female than controls, and results are not adjusted for sex, age or apoe4. Groups are equal in size but not matched.
+- A1 and A2 cases are older and more female than controls, and results are not adjusted for sex, age or apoe4. Groups are equal in size but not matched.    
 - A2 uses DLB as part of the control group. A1 and A2 are not independent because A2 cases include the A1 cases.
 - The A3 Validation set is small (56 vs 56), which limits its power.
 - The direction of miRNA levels in AD is not claimed here; the module is reported as pattern-positive in the LOW state.
